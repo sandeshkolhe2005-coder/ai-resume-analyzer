@@ -2,9 +2,7 @@
 import ResumeUpload from "./components/ResumeUpload";
 
 function App() {
-  return (
-    <ResumeUpload />
-  );
+  return <ResumeUpload />;
 }
 
 export default App;
